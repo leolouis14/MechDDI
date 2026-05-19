@@ -1,0 +1,694 @@
+{
+    "200": {
+        "relid": "GiG",
+        "name": "interacts"
+    },
+    "201": {
+        "relid": "CrC",
+        "name": "resembles"
+    },
+    "202": {
+        "relid": "DdG",
+        "name": "downregulates"
+    },
+    "203": {
+        "relid": "DpS",
+        "name": "presents"
+    },
+    "204": {
+        "relid": "DlA",
+        "name": "localizes"
+    },
+    "205": {
+        "relid": "CtD",
+        "name": "treats"
+    },
+    "206": {
+        "relid": "CbG",
+        "name": "binds"
+    },
+    "207": {
+        "relid": "CuG",
+        "name": "upregulates"
+    },
+    "208": {
+        "relid": "DrD",
+        "name": "resembles"
+    },
+    "209": {
+        "relid": "DaG",
+        "name": "associates"
+    },
+    "210": {
+        "relid": "CpD",
+        "name": "palliates"
+    },
+    "211": {
+        "relid": "AdG",
+        "name": "downregulates"
+    },
+    "212": {
+        "relid": "AuG",
+        "name": "upregulates"
+    },
+    "213": {
+        "relid": "GcG",
+        "name": "covaries"
+    },
+    "214": {
+        "relid": "GpMF",
+        "name": "participates"
+    },
+    "215": {
+        "relid": "PCiC",
+        "name": "includes"
+    },
+    "216": {
+        "relid": "GpCC",
+        "name": "participates"
+    },
+    "217": {
+        "relid": "Gr>G",
+        "name": "regulates"
+    },
+    "218": {
+        "relid": "CdG",
+        "name": "downregulates"
+    },
+    "219": {
+        "relid": "DuG",
+        "name": "upregulates"
+    },
+    "220": {
+        "relid": "GpPW",
+        "name": "participates"
+    },
+    "221": {
+        "relid": "CcSE",
+        "name": "causes"
+    },
+    "222": {
+        "relid": "AeG",
+        "name": "expresses"
+    },
+    "0": {
+        "name": "hypoglycaemia neonatal"
+    },
+    "1": {
+        "name": "appendectomy"
+    },
+    "2": {
+        "name": "appendicitis"
+    },
+    "3": {
+        "name": "Hypercapnia"
+    },
+    "4": {
+        "name": "stridor"
+    },
+    "5": {
+        "name": "esophageal spasm"
+    },
+    "6": {
+        "name": "optic disc edema"
+    },
+    "7": {
+        "name": "Aphonia"
+    },
+    "8": {
+        "name": "idiopathic thrombocytopenic purpura"
+    },
+    "9": {
+        "name": "glomerulonephritis"
+    },
+    "10": {
+        "name": "Hoarseness"
+    },
+    "11": {
+        "name": "perirectal abscess"
+    },
+    "12": {
+        "name": "vocal cord paralysis"
+    },
+    "13": {
+        "name": "Cholangitis"
+    },
+    "14": {
+        "name": "Deafness neurosensory"
+    },
+    "15": {
+        "name": "amenorrhea"
+    },
+    "16": {
+        "name": "coated tongue"
+    },
+    "17": {
+        "name": "bad breath"
+    },
+    "18": {
+        "name": "Arthritis infective"
+    },
+    "19": {
+        "name": "hepatic neoplasia"
+    },
+    "20": {
+        "name": "Abnormal vision"
+    },
+    "21": {
+        "name": "Breast cyst"
+    },
+    "22": {
+        "name": "acne rosacea"
+    },
+    "23": {
+        "name": "blepharitis"
+    },
+    "24": {
+        "name": "Vestibular disorder"
+    },
+    "25": {
+        "name": "breast dysplasia"
+    },
+    "26": {
+        "name": "autonomic instability"
+    },
+    "27": {
+        "name": "malabsorption"
+    },
+    "28": {
+        "name": "keratitis sicca"
+    },
+    "29": {
+        "name": "psoriatic arthritis"
+    },
+    "30": {
+        "name": "coeliac disease"
+    },
+    "31": {
+        "name": "adjustment disorder"
+    },
+    "32": {
+        "name": "soft tissue infection"
+    },
+    "33": {
+        "name": "floaters"
+    },
+    "34": {
+        "name": "thyroid neoplasia"
+    },
+    "35": {
+        "name": "bone inflammation"
+    },
+    "36": {
+        "name": "contracture"
+    },
+    "37": {
+        "name": "proctitis"
+    },
+    "38": {
+        "name": "hyperparathyroidism"
+    },
+    "39": {
+        "name": "Raynauds phenomenon"
+    },
+    "40": {
+        "name": "portal vein thrombosis"
+    },
+    "41": {
+        "name": "synovitis"
+    },
+    "42": {
+        "name": "prostatitis"
+    },
+    "43": {
+        "name": "femoral neck fracture"
+    },
+    "44": {
+        "name": "monoclonal gammopathy"
+    },
+    "45": {
+        "name": "atrial septal defect"
+    },
+    "46": {
+        "name": "obstructive uropathy"
+    },
+    "47": {
+        "name": "Rhagades"
+    },
+    "48": {
+        "name": "intestinal functional disorder"
+    },
+    "49": {
+        "name": "myelopathy"
+    },
+    "50": {
+        "name": "flashing lights"
+    },
+    "51": {
+        "name": "adenitis"
+    },
+    "52": {
+        "name": "elevated prostate specific antigen"
+    },
+    "53": {
+        "name": "dysaesthesia"
+    },
+    "54": {
+        "name": "Parkinson"
+    },
+    "55": {
+        "name": "macula lutea degeneration"
+    },
+    "56": {
+        "name": "atrioventricular block second degree"
+    },
+    "57": {
+        "name": "bundle branch block"
+    },
+    "58": {
+        "name": "external ear infection"
+    },
+    "59": {
+        "name": "enteritis"
+    },
+    "60": {
+        "name": "duodenal ulcer haemorrhage"
+    },
+    "61": {
+        "name": "polymyositis"
+    },
+    "62": {
+        "name": "carcinoma of the colon"
+    },
+    "63": {
+        "name": "myocarditis"
+    },
+    "64": {
+        "name": "Cardiac tamponade"
+    },
+    "65": {
+        "name": "Sinus headache"
+    },
+    "66": {
+        "name": "pneumonia Klebsiella"
+    },
+    "67": {
+        "name": "Thrombophlebitis"
+    },
+    "68": {
+        "name": "duodenal ulcer perforation"
+    },
+    "69": {
+        "name": "gouty arthritis"
+    },
+    "70": {
+        "name": "respiratory alkalosis"
+    },
+    "71": {
+        "name": "Scleroderma"
+    },
+    "72": {
+        "name": "Cor pulmonale"
+    },
+    "73": {
+        "name": "colitis pseudomembranous"
+    },
+    "74": {
+        "name": "premature menopause"
+    },
+    "75": {
+        "name": "umbilical hernia"
+    },
+    "76": {
+        "name": "epicondylitis"
+    },
+    "77": {
+        "name": "ingrowing nail"
+    },
+    "78": {
+        "name": "dermatitis seborrheic"
+    },
+    "79": {
+        "name": "candidiasis of vagina"
+    },
+    "80": {
+        "name": "eyelid diseases"
+    },
+    "81": {
+        "name": "periodontitis"
+    },
+    "82": {
+        "name": "seborrhoeic keratosis"
+    },
+    "83": {
+        "name": "actinic keratosis"
+    },
+    "84": {
+        "name": "Glossitis"
+    },
+    "85": {
+        "name": "squamous cell carcinoma of skin"
+    },
+    "86": {
+        "name": "pancreatic cancer"
+    },
+    "87": {
+        "name": "Tenosynovitis"
+    },
+    "88": {
+        "name": "liver abscess"
+    },
+    "89": {
+        "name": "rectal polyp"
+    },
+    "90": {
+        "name": "salivary gland inflammation"
+    },
+    "91": {
+        "name": "brain concussion"
+    },
+    "92": {
+        "name": "breast enlargement"
+    },
+    "93": {
+        "name": "Altered Bowel Function"
+    },
+    "94": {
+        "name": "schizoaffective disorder"
+    },
+    "95": {
+        "name": "Pharyngitis Streptococcal"
+    },
+    "96": {
+        "name": "Nephrogenic diabetes insipidus"
+    },
+    "97": {
+        "name": "portal hypertension"
+    },
+    "98": {
+        "name": "brain neoplasm"
+    },
+    "99": {
+        "name": "Seroma"
+    },
+    "100": {
+        "name": "trigger finger"
+    },
+    "101": {
+        "name": "Nail disorder"
+    },
+    "102": {
+        "name": "lichen planus"
+    },
+    "103": {
+        "name": "gastric polyps"
+    },
+    "104": {
+        "name": "hepatitis B"
+    },
+    "105": {
+        "name": "breast tenderness"
+    },
+    "106": {
+        "name": "schizophrenia"
+    },
+    "107": {
+        "name": "ketoacidosis"
+    },
+    "108": {
+        "name": "sarcoidosis"
+    },
+    "109": {
+        "name": "Diabetic Nephropathy"
+    },
+    "110": {
+        "name": "OPTIC NEURITIS"
+    },
+    "111": {
+        "name": "eye injury"
+    },
+    "112": {
+        "name": "tracheostomy"
+    },
+    "113": {
+        "name": "erysipelas"
+    },
+    "114": {
+        "name": "hepatorenal syndrome"
+    },
+    "115": {
+        "name": "EBV infection"
+    },
+    "116": {
+        "name": "Caesarean Section"
+    },
+    "117": {
+        "name": "cerebral artery embolism"
+    },
+    "118": {
+        "name": "malignant hypertension"
+    },
+    "119": {
+        "name": "Post nasal drip"
+    },
+    "120": {
+        "name": "labyrinthitis"
+    },
+    "121": {
+        "name": "encephalitis"
+    },
+    "122": {
+        "name": "neck mass"
+    },
+    "123": {
+        "name": "Postherpetic Neuralgia"
+    },
+    "124": {
+        "name": "renal mass"
+    },
+    "125": {
+        "name": "paronychia"
+    },
+    "126": {
+        "name": "hyperaesthesia"
+    },
+    "127": {
+        "name": "furuncle"
+    },
+    "128": {
+        "name": "polymyalgia rheumatica"
+    },
+    "129": {
+        "name": "coronary artery bypass graft"
+    },
+    "130": {
+        "name": "pleural fibrosis"
+    },
+    "131": {
+        "name": "costochondritis"
+    },
+    "132": {
+        "name": "Transfusion reaction"
+    },
+    "133": {
+        "name": "inflammatory bowel disease"
+    },
+    "134": {
+        "name": "serum sickness"
+    },
+    "135": {
+        "name": "pneumonia primary atypical"
+    },
+    "136": {
+        "name": "Ovarian cancer"
+    },
+    "137": {
+        "name": "Gastric Cancer"
+    },
+    "138": {
+        "name": "varicose vein"
+    },
+    "139": {
+        "name": "synovial cyst"
+    },
+    "140": {
+        "name": "vaginal discharge"
+    },
+    "141": {
+        "name": "haemangioma"
+    },
+    "142": {
+        "name": "incisional hernia"
+    },
+    "143": {
+        "name": "Arthritis bacterial"
+    },
+    "144": {
+        "name": "Splenic infarction"
+    },
+    "145": {
+        "name": "Hernia Inguinal"
+    },
+    "146": {
+        "name": "meningioma"
+    },
+    "147": {
+        "name": "Dyspnoea paroxysmal nocturnal"
+    },
+    "148": {
+        "name": "carotid bruit"
+    },
+    "149": {
+        "name": "vitamin B 12 deficiency"
+    },
+    "150": {
+        "name": "cheilosis"
+    },
+    "151": {
+        "name": "paraplegia"
+    },
+    "152": {
+        "name": "Enuresis"
+    },
+    "153": {
+        "name": "Anemia aplastic"
+    },
+    "154": {
+        "name": "Aseptic meningitis"
+    },
+    "155": {
+        "name": "Alcoholic intoxication"
+    },
+    "156": {
+        "name": "Irritation Skin"
+    },
+    "157": {
+        "name": "Bradyarrhythmia"
+    },
+    "158": {
+        "name": "conversion disorder"
+    },
+    "159": {
+        "name": "bladder cancer"
+    },
+    "160": {
+        "name": "Sjogrens syndrome"
+    },
+    "161": {
+        "name": "Vitreous haemorrhage"
+    },
+    "162": {
+        "name": "Breast disorder"
+    },
+    "163": {
+        "name": "venous insufficiency"
+    },
+    "164": {
+        "name": "myasthenia gravis"
+    },
+    "165": {
+        "name": "tension headache"
+    },
+    "166": {
+        "name": "pigmentation disorder"
+    },
+    "167": {
+        "name": "hyperpigmentation"
+    },
+    "168": {
+        "name": "kidney transplant"
+    },
+    "169": {
+        "name": "diabetes insipidus"
+    },
+    "170": {
+        "name": "folliculitis"
+    },
+    "171": {
+        "name": "empyema"
+    },
+    "172": {
+        "name": "platelet disorder"
+    },
+    "173": {
+        "name": "allergic alveolitis"
+    },
+    "174": {
+        "name": "hay fever"
+    },
+    "175": {
+        "name": "abortion spontaneous"
+    },
+    "176": {
+        "name": "esophageal cancer"
+    },
+    "177": {
+        "name": "neurogenic bladder"
+    },
+    "178": {
+        "name": "enterocolitis"
+    },
+    "179": {
+        "name": "motor retardation"
+    },
+    "180": {
+        "name": "cryptococcosis"
+    },
+    "181": {
+        "name": "chronic hepatitis"
+    },
+    "182": {
+        "name": "food intolerance"
+    },
+    "183": {
+        "name": "histoplasmosis"
+    },
+    "184": {
+        "name": "connective tissue disease"
+    },
+    "185": {
+        "name": "Anisocoria"
+    },
+    "186": {
+        "name": "calculus ureteric"
+    },
+    "187": {
+        "name": "Menstrual Disorder"
+    },
+    "188": {
+        "name": "dysphemia"
+    },
+    "189": {
+        "name": "irregular menstrual cycle"
+    },
+    "190": {
+        "name": "agoraphobia"
+    },
+    "191": {
+        "name": "pancreatic pseudocyst"
+    },
+    "192": {
+        "name": "pyuria"
+    },
+    "193": {
+        "name": "hyperphosphatemia"
+    },
+    "194": {
+        "name": "postmenopausal bleeding"
+    },
+    "195": {
+        "name": "status epilepticus"
+    },
+    "196": {
+        "name": "multifocal leukoencephalopathy"
+    },
+    "197": {
+        "name": "esophageal stenosis"
+    },
+    "198": {
+        "name": "Bunion"
+    },
+    "199": {
+        "name": "Cystitis Interstitial"
+    }
+}
